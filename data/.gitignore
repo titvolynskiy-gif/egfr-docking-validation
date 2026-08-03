@@ -1,0 +1,9 @@
+work/
+results/poses/
+data/*.pdb
+data/vina
+data/dude_egfr_*.ism
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,18 @@
+# Core cheminformatics
+rdkit>=2024.03.1
+numpy>=1.26
+matplotlib>=3.8
+
+# Ligand preparation (RDKit mol -> PDBQT)
+meeko>=0.7.1
+# meeko 0.7.1 publishes no dependency metadata on PyPI and fails at import
+# without gemmi, so it is pinned explicitly here.
+gemmi>=0.6.0
+
+# Receptor preparation (PDB -> rigid PDBQT).
+# macOS wheels target macOS 14+; on older macOS install Open Babel separately.
+openbabel-wheel>=3.1.1.21
+
+# AutoDock Vina itself is NOT installed from PyPI: that package ships only
+# Linux x86_64 wheels. 01_dock_egfr.py downloads the official prebuilt binary
+# for the host platform (including mac_aarch64) from the AutoDock-Vina releases.
